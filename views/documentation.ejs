@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Documentation API</title>
+</head>
+<body>
+  <h1>Documentation de l'API Catway</h1>
+
+  <a href="/">Retour à l'accueil</a>
+
+  <hr>
+
+  <h2>Présentation</h2>
+  <p>
+    Cette API permet de gérer les utilisateurs, les catways et les réservations
+    d’un port de plaisance.
+  </p>
+
+  <h2>Tutoriel</h2>
+  <p>
+    L’utilisateur se connecte via la page d’accueil, puis accède au tableau de bord
+    pour gérer les données.
+  </p>
+
+  <h2>Routes principales</h2>
+
+  <h3>Authentification</h3>
+  <ul>
+    <li>GET / → page d’accueil</li>
+    <li>POST /login → connexion</li>
+    <li>GET /logout → déconnexion</li>
+  </ul>
+
+  <h3>Utilisateurs</h3>
+  <ul>
+    <li>POST /users/create → créer un utilisateur</li>
+    <li>POST /users/update → modifier un utilisateur</li>
+    <li>POST /users/delete → supprimer un utilisateur</li>
+  </ul>
+
+  <h3>Catways</h3>
+  <ul>
+    <li>GET /catways → liste des catways</li>
+    <li>GET /catways/details?id=... → détails d’un catway</li>
+    <li>POST /catways/create → créer un catway</li>
+    <li>POST /catways/update → modifier un catway</li>
+    <li>POST /catways/delete → supprimer un catway</li>
+  </ul>
+
+  <h3>Réservations</h3>
+  <ul>
+    <li>GET /reservations → liste des réservations</li>
+    <li>GET /reservations/details?id=... → détails d’une réservation</li>
+    <li>POST /reservations/create → créer une réservation</li>
+    <li>POST /reservations/delete → supprimer une réservation</li>
+  </ul>
+
+  <h2>Exemples</h2>
+  <p>Créer un catway :</p>
+  <pre>
+catwayNumber: 12
+type: long
+catwayState: bon état
+  </pre>
+
+  <p>Créer une réservation :</p>
+  <pre>
+catwayNumber: 12
+clientName: Jean Dupont
+boatName: Sea Star
+checkIn: 2026-03-10
+checkOut: 2026-03-15
+  </pre>
+
+  <h2>Glossaire</h2>
+  <ul>
+    <li><strong>Catway :</strong> emplacement d’amarrage pour un bateau.</li>
+    <li><strong>Réservation :</strong> période de location d’un catway.</li>
+    <li><strong>Dashboard :</strong> tableau de bord de gestion.</li>
+  </ul>
+</body>
+</html>

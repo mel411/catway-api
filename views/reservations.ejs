@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Liste des réservations</title>
+</head>
+<body>
+  <h1>Liste des réservations</h1>
+
+  <a href="/dashboard">Retour au dashboard</a>
+
+  <hr>
+
+  <% if (reservations.length === 0) { %>
+    <p>Aucune réservation trouvée.</p>
+  <% } %>
+
+  <% reservations.forEach(reservation => { %>
+    <div style="margin-bottom: 20px;">
+      <p><strong>ID :</strong> <%= reservation._id %></p>
+      <p><strong>Catway Number :</strong> <%= reservation.catwayNumber %></p>
+      <p><strong>Client :</strong> <%= reservation.clientName %></p>
+      <p><strong>Bateau :</strong> <%= reservation.boatName %></p>
+      <p><strong>Check-in :</strong> <%= reservation.checkIn %></p>
+      <p><strong>Check-out :</strong> <%= reservation.checkOut %></p>
+      <a href="/reservation/<%= reservation._id %>">Voir les détails</a>
+      <hr>
+    </div>
+  <% }) %>
+</body>
+</html>

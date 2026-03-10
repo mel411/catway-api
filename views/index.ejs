@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Accueil - Catway API</title>
+</head>
+<body>
+  <h1>Bienvenue sur l'application Catway API</h1>
+
+  <p>
+    Cette application permet de gérer les utilisateurs, les catways et les réservations
+    d’un port de plaisance.
+  </p>
+
+  <h2>Connexion</h2>
+
+  <% if (error) { %>
+    <p style="color: red;"><%= error %></p>
+  <% } %>
+
+  <form action="/login" method="POST">
+    <div>
+      <label>Email :</label>
+      <input type="email" name="email" required />
+    </div>
+    <br />
+    <div>
+      <label>Mot de passe :</label>
+      <input type="password" name="password" required />
+    </div>
+    <br />
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <br>
+  <a href="/documentation">Accéder à la documentation de l’API</a>
+</body>
+</html>

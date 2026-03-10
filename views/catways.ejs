@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Liste des catways</title>
+</head>
+<body>
+  <h1>Liste des catways</h1>
+
+  <a href="/dashboard">Retour au dashboard</a>
+
+  <hr>
+
+  <% if (catways.length === 0) { %>
+    <p>Aucun catway trouvé.</p>
+  <% } %>
+
+  <% catways.forEach(catway => { %>
+    <div style="margin-bottom: 20px;">
+      <p><strong>ID :</strong> <%= catway._id %></p>
+      <p><strong>Numéro :</strong> <%= catway.catwayNumber %></p>
+      <p><strong>Type :</strong> <%= catway.type %></p>
+      <p><strong>État :</strong> <%= catway.catwayState %></p>
+      <a href="/catway/<%= catway._id %>">Voir les détails</a>
+      <hr>
+    </div>
+  <% }) %>
+</body>
+</html>
